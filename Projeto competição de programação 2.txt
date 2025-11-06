@@ -1,0 +1,49 @@
+﻿Simulador de descarte de lixo e poluição no rio
+Fingir que a pessoa está na vida dela de verdade e tomando decisões de descarte
+A medida que o lixo é jogado de forma errada, a poluição deve refletir isso.
+
+
+Atores:
+Lixeira
+Personagem
+Lixos: papel de bala, copo de plástico
+
+
+Personagem anda pela tela e pode descartar o lixo
+
+
+Vou utilizar dados do IBGE e da ANA.
+Vou utilizar imagens somente com Creative Commons BY.
+
+
+Táticas que uso para achar erros:
+Depuração
+Testar com valores diferentes
+
+
+Pensei na seguinte estrutura pra minha apresentação: 
+
+
+Introdução: uma frase chocante mas real para pegar atenção de todo mundo 
+O problema: descrever melhor o contexto 
+O programa: mostrar um vídeo do programa já rodando 
+A solução: discutir como o programa ajuda as pessoas a se conscientizarem 
+Próximos passos: possíveis caminhos pro programa e para as pessoas
+
+
+https://cdn3.gnarususercontent.com.br/3961-inteligencia-artificial/3961_aula06/Apresenta%C3%A7%C3%A3o%20do%20grupo%20Cardume.pdf
+
+
+
+
+Qual foi a parte mais dificil de fazer o jogo?
+
+
+A parte mais dificil foi pensar como seria feita a programação dos atores uma vez que há
+muitos atores em cena. Nunca programei com tantos atores assim.
+
+
+
+
+Gostei bastante do uso da IA para…
+Penso que poderia usar no meu dia a dia em tal e tal situação.
